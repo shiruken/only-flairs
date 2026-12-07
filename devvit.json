@@ -16,5 +16,8 @@
       "onCommentSubmit",
       "onModAction"
     ]
+  },
+  "dev": {
+    "subreddit": "only_flairs_dev"
   }
 }
